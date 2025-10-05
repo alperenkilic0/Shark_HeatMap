@@ -2,7 +2,7 @@ import pandas as pd
 import folium
 from folium.plugins import HeatMap
 
-# CSV dosyanı yükle
+# CSV dosyanı yükle. Dont forget use your file directory
 df = pd.read_csv(r"C:/Users/Alperen/Desktop/sharks.csv")
 
 # Türlere özel resim URL’leri
@@ -74,4 +74,5 @@ folium.LayerControl(collapsed=False).add_to(m)
 
 # Haritayı kaydet
 m.save("shark_heatmap_popup_colorful.html")
+
 print("✅ Canlı renkli HeatMap + Popup haritası oluşturuldu: shark_heatmap_popup_colorful.html")
